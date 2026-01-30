@@ -1,0 +1,2 @@
+{"id":"1","subject":"Refund request","body":"I was charged twice...","language":"en","customer_tier":"pro","sla_hours_remaining":4,"tags":["billing"],"expected":{"category":"billing","priority":"P1"}}
+{"id":"2","subject":"App crash","body":"When I click export it crashes...","language":"en","customer_tier":"free","sla_hours_remaining":20,"tags":["bug"],"expected":{"category":"bug","priority":"P2"}}
